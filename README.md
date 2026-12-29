@@ -1,2 +1,2 @@
-# github-learning BRANCH
-This is branch of Main Repository.
+# github-learning MERGED BRANCH
+Merged repository!
